@@ -1,0 +1,45 @@
+{
+  "rows": {
+    "train": 44809,
+    "valid": 16219,
+    "test": 56630
+  },
+  "positives": {
+    "train": 712,
+    "valid": 231,
+    "test": 670
+  },
+  "best_iteration": 230,
+  "valid": {
+    "logistic": {
+      "roc_auc": 0.5849,
+      "pr_auc": 0.0217,
+      "base_rate": 0.0142,
+      "lift_top10": 1.65,
+      "brier": 0.2266
+    },
+    "xgboost": {
+      "roc_auc": 0.5605,
+      "pr_auc": 0.0226,
+      "base_rate": 0.0142,
+      "lift_top10": 1.3,
+      "brier": 0.01406
+    }
+  },
+  "test": {
+    "logistic": {
+      "roc_auc": 0.5766,
+      "pr_auc": 0.0217,
+      "base_rate": 0.0118,
+      "lift_top10": 1.91,
+      "brier": 0.16474
+    },
+    "xgboost": {
+      "roc_auc": 0.5769,
+      "pr_auc": 0.0185,
+      "base_rate": 0.0118,
+      "lift_top10": 1.93,
+      "brier": 0.01169
+    }
+  }
+}

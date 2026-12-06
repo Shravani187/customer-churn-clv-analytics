@@ -1,0 +1,75 @@
+{
+  "simulated": true,
+  "true_rel_lift": 0.3,
+  "discount": 0.1,
+  "customers": 56630,
+  "baseline_rate": 0.01183,
+  "power": {
+    "n_per_arm_for_true_lift": 16653,
+    "n_per_arm_for_10pct_lift": 137507,
+    "n_per_arm_available": 28315
+  },
+  "replications": {
+    "runs": 300,
+    "empirical_power": 0.937,
+    "mean_rel_lift": 0.2988,
+    "rel_lift_p5_p95": [
+      0.1402,
+      0.4754
+    ]
+  },
+  "aa_test": {
+    "runs": 300,
+    "empirical_power": 0.077,
+    "mean_rel_lift": -0.0012,
+    "rel_lift_p5_p95": [
+      -0.1399,
+      0.1448
+    ]
+  },
+  "srm": {
+    "control": 28446,
+    "treatment": 28184,
+    "chi2": 1.212,
+    "p_value": 0.2709
+  },
+  "conversion": {
+    "control_rate": 0.01283,
+    "treatment_rate": 0.01384,
+    "abs_lift": 0.00101,
+    "rel_lift": 0.0784,
+    "ci95_abs": [
+      -0.00088,
+      0.0029
+    ],
+    "z": 1.044,
+    "p_value": 0.29650346958477114
+  },
+  "revenue": {
+    "control_mean": 2.101,
+    "treatment_mean": 1.9659,
+    "diff": -0.1351,
+    "welch_t": -0.627,
+    "p_value": 0.5308338955147741,
+    "bootstrap_ci95": [
+      -0.5507,
+      0.2779
+    ]
+  },
+  "revenue_cuped": {
+    "control_mean": 2.1016,
+    "treatment_mean": 1.9654,
+    "diff": -0.1362,
+    "welch_t": -0.632,
+    "p_value": 0.5274949973461779,
+    "bootstrap_ci95": [
+      -0.5546,
+      0.2758
+    ]
+  },
+  "cuped_variance_reduction": 0.0002,
+  "decision": {
+    "net_value_per_customer": -0.6351,
+    "ship": false
+  }
+}

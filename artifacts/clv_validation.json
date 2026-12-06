@@ -1,0 +1,98 @@
+{
+  "cutoff": "2018-03-01",
+  "horizon_weeks": 26,
+  "customers": 56629,
+  "bgnbd": {
+    "r": 0.0163,
+    "alpha": 9.2986,
+    "a": 1.343,
+    "b": 0.222
+  },
+  "gamma_gamma": {
+    "p": 4.1079,
+    "q": 3.4835,
+    "v": 91.5851
+  },
+  "purchases": {
+    "predicted": 733.4,
+    "actual": 721
+  },
+  "revenue": {
+    "predicted": 113965.0,
+    "actual": 107066.0
+  },
+  "top_decile_share_of_repeat_revenue": 0.218,
+  "spearman_clv_vs_revenue": 0.022,
+  "deciles": [
+    {
+      "dec": 1,
+      "predicted": 37.4,
+      "actual": 46.0,
+      "clv": 3273.6,
+      "revenue": 5365.6
+    },
+    {
+      "dec": 2,
+      "predicted": 44.2,
+      "actual": 65.0,
+      "clv": 4429.7,
+      "revenue": 8419.9
+    },
+    {
+      "dec": 3,
+      "predicted": 51.2,
+      "actual": 51.0,
+      "clv": 5394.5,
+      "revenue": 5136.2
+    },
+    {
+      "dec": 4,
+      "predicted": 58.1,
+      "actual": 70.0,
+      "clv": 6391.7,
+      "revenue": 11417.1
+    },
+    {
+      "dec": 5,
+      "predicted": 65.5,
+      "actual": 84.0,
+      "clv": 7493.0,
+      "revenue": 10860.1
+    },
+    {
+      "dec": 6,
+      "predicted": 73.1,
+      "actual": 69.0,
+      "clv": 8782.9,
+      "revenue": 10375.5
+    },
+    {
+      "dec": 7,
+      "predicted": 81.3,
+      "actual": 60.0,
+      "clv": 10294.0,
+      "revenue": 11067.7
+    },
+    {
+      "dec": 8,
+      "predicted": 86.0,
+      "actual": 54.0,
+      "clv": 12460.5,
+      "revenue": 7773.8
+    },
+    {
+      "dec": 9,
+      "predicted": 91.7,
+      "actual": 92.0,
+      "clv": 16304.3,
+      "revenue": 13353.5
+    },
+    {
+      "dec": 10,
+      "predicted": 144.8,
+      "actual": 130.0,
+      "clv": 39140.7,
+      "revenue": 23296.6
+    }
+  ]
+}

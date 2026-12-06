@@ -1,0 +1,17 @@
+{
+  "recency_days": 0.5643799901008606,
+  "avg_days_late": 0.18317000567913055,
+  "tenure_days": 0.18100999295711517,
+  "avg_review": 0.15500999987125397,
+  "freight_share": 0.1546500027179718,
+  "monetary": 0.14348000288009644,
+  "avg_order_value": 0.12511999905109406,
+  "avg_installments": 0.1156499981880188,
+  "avg_delivery_days": 0.10259000211954117,
+  "cat_health_beauty": 0.06795000284910202,
+  "cat_furniture_decor": 0.04820000007748604,
+  "cat_sports_leisure": 0.0400799997150898,
+  "state_other": 0.03285999968647957,
+  "cat_other": 0.02824999950826168,
+  "avg_items": 0.02522999979555607
+}
