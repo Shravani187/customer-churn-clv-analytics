@@ -2,6 +2,8 @@
 
 End-to-end customer analytics on **~99k real orders** from Olist, a Brazilian e-commerce marketplace: SQL analytics, survival analysis, a leakage-safe churn model with SHAP explanations, probabilistic CLV (BG/NBD + Gamma-Gamma written from the papers), and a fully worked A/B test. Ships as a Streamlit dashboard, a FastAPI scoring service, tested code and CI.
 
+**Live dashboard:** https://olist-customer-retention-clv.streamlit.app
+
 **Business question:** *Which customers will come back, what are they worth, and is a win-back coupon worth sending?*
 
 | Concept | Where |
