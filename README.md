@@ -2,7 +2,8 @@
 
 End-to-end customer analytics on **~99k real orders** from Olist, a Brazilian e-commerce marketplace: SQL analytics, survival analysis, a leakage-safe churn model with SHAP explanations, probabilistic CLV (BG/NBD + Gamma-Gamma written from the papers), and a fully worked A/B test. Ships as a Streamlit dashboard, a FastAPI scoring service, tested code and CI.
 
-**Live dashboard:** https://olist-customer-retention-clv.streamlit.app
+**Live dashboard:** https://olist-customer-retention-clv.streamlit.app  
+**Live API:** https://customer-churn-clv-api.onrender.com/docs (free tier: the first request after idle takes ~50 s)
 
 **Business question:** *Which customers will come back, what are they worth, and is a win-back coupon worth sending?*
 
@@ -88,8 +89,8 @@ python scripts/build_notebooks.py # regenerate and execute the notebooks
 
 API example:
 ```bash
-curl localhost:8000/customers/c8460e4251689ba205045f3ea17884a1
-curl -X POST localhost:8000/score -H "content-type: application/json" \
+curl https://customer-churn-clv-api.onrender.com/customers/c8460e4251689ba205045f3ea17884a1
+curl -X POST https://customer-churn-clv-api.onrender.com/score -H "content-type: application/json" \
   -d '{"recency_days":30,"tenure_days":200,"frequency":2,"monetary":300,"avg_order_value":150}'
 ```
 
